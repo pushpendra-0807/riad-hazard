@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+# runtime database, evidence, and backups
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# local environment secrets
+.env
+.env.*
+
+# training runs are large; results/ keeps the numbers
+runs/
+logs/
+*.pt
+
+# built by `python -m src.export_web`; published on the gh-pages branch
+web/models/

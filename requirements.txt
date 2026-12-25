@@ -1,0 +1,23 @@
+# Core ROADGUARD AI Backend
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.12
+pydantic>=2.7
+opencv-python-headless>=4.9
+pillow>=10.0
+numpy>=1.26
+reportlab>=4.0
+onnxruntime>=1.19
+websockets>=13.0
+httpx>=0.27
+pytest>=8.0
+
+# Optional AI / Training / Legacy Streamlit Demo
+# GPU build on Windows: uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# torch>=2.4
+# torchvision>=0.19
+# ultralytics>=8.3
+# onnxruntime>=1.19
+# remotezip>=0.12
+# requests>=2.31
+# streamlit>=1.38
